@@ -16,7 +16,7 @@ I study **Internet measurement, observability, cyberspace mapping, and routing s
 ## 📝 Selected Publications
 
 **Parade: Unified and Data-Driven PrefixAS Semantics for BGP Anomaly Detection**  
-ACM CCS 2026 · First author · [💻 Code](https://github.com/weiyz23/CCS26-Parade)
+ACM CCS 2026 · First author · [📄 Paper](https://dl.acm.org/doi/10.1145/3830454.3846639)
 
 **GlassMiner: Mining Looking Glass Services via Structure-Semantics Fusion for Web Observability**  
 The Web Conference (WWW) 2026 · First author · [📄 Paper](https://dl.acm.org/doi/10.1145/3774904.3792698)
